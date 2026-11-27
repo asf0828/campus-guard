@@ -1,4 +1,3 @@
-
 class BaseConocimiento:
     """
     Base de conocimiento de CampusGuard.
