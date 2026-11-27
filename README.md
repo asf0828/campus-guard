@@ -56,6 +56,7 @@ cd campus-guard
 python busqueda_no_informada.py   # BFS y DFS, con el plan paso a paso
 python busqueda_informada.py      # A*, con el plan paso a paso
 python benchmark.py               # los tres algoritmos con nodos, tiempo y costo
+python fase3_kb/simulacion_campusguard.py   # base de conocimiento y motor de reglas
 ```
 
 El benchmark ejecuta los tres algoritmos sobre el mismo estado inicial y reporta el plan encontrado, el número de acciones, el costo, los nodos expandidos, la frontera máxima, los estados en memoria y el tiempo promedio de 100 ejecuciones. Los tiempos dependen del equipo; el resto de las cifras es siempre el mismo.
@@ -75,6 +76,7 @@ El benchmark ejecuta los tres algoritmos sobre el mismo estado inicial y reporta
 | `busqueda_no_informada.py` | BFS y DFS en grafo |
 | `busqueda_informada.py` | A* en grafo, guiado por la heurística del problema |
 | `benchmark.py` | Comparación de los tres algoritmos sobre el mismo estado inicial |
+| `fase3_kb/` | Agente lógico de alerta temprana: reglas (`reglas.py`), base de conocimiento con TELL, ASK y encadenamiento hacia adelante (`base_conocimiento.py`) y la traza de dos instantes (`simulacion_campusguard.py`) |
 
 ## Documentación
 

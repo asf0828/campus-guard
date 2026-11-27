@@ -50,6 +50,11 @@ class BaseConocimiento:
                             f"{regla['nombre']}: "
                             f"Se infiere {conclusion}"
                         )
+
+                        # Si la regla trae una explicación, la mostramos
+                        # para que cada decisión quede justificada.
+                        if regla.get("descripcion"):
+                            print(f"    porque: {regla['descripcion']}")
                         hubo_cambios = True
 
     def ask(self, consulta):
